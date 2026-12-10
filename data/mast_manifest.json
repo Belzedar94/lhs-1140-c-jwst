@@ -1,0 +1,341 @@
+{
+  "target": "LHS 1140 c",
+  "snapshot": {
+    "utc": "2026-12-10T16:43:23.694111+00:00",
+    "tap": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "adql": "select pl_name,hostname,ra,dec,tran_flag,pl_rade,pl_eqt,pl_insol,\npl_orbper,pl_orbpererr1,pl_orbpererr2,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,\npl_tranmid_systemref,pl_trandur,pl_ratror,pl_ratdor,pl_imppar,pl_orbincl,\npl_orbeccen,pl_orblper,pl_bmasse,pl_bmassprov,st_teff,st_logg,st_met,st_rad,st_mass,\npl_orbper_reflink,pl_tranmid_reflink from pscomppars\nwhere tran_flag=1 and pl_rade<=3.8 and (pl_eqt<=680 or pl_insol<=30) order by pl_name",
+    "mast": "https://mast.stsci.edu/api/v0/invoke",
+    "mast_service": "Mast.Caom.Filtered",
+    "filters": {
+      "obs_collection": "JWST",
+      "dataRights": "PUBLIC",
+      "dataproduct_type": "timeseries",
+      "calib_level": 3
+    },
+    "trexolists": "https://www.stsci.edu/~nnikolov/TrExoLiSTS/JWST/03_trexolists_extended.csv",
+    "http_status": 200
+  },
+  "associations": [
+    {
+      "target": "LHS 1140 c",
+      "association": "jw06543-o002_t002_niriss_clear-gr700xd-substrip256",
+      "release": "2024-04-08",
+      "scheduled": false,
+      "public": "PUBLIC",
+      "epoch": 507,
+      "predicted_bjd": 2460304.7094799997,
+      "products": [
+        {
+          "productfilename": "jw06543-o002_t002_niriss_clear-gr700xd-substrip256_whtlt.ecsv",
+          "datauri": "mast:JWST/product/jw06543-o002_t002_niriss_clear-gr700xd-substrip256_whtlt.ecsv",
+          "contentlength": "87982",
+          "contentchecksum": "md5:615368355bf91e17544a51ca0b8399de",
+          "cache_file": "jw06543-o002_t002_niriss_clear-gr700xd-substrip256_whtlt.ecsv.gz",
+          "cache_sha256": "84fa2acb8afccbdfd8f32083e128fe92cf0926c0c7d58615e7c05d2d572175b9",
+          "fits_or_ecsv_sha256": "2c1f8f42cafb63f4f6fd6a388a67d59da0a44f4234bf8415132ab187a3fbc2ed",
+          "bytes": 87982,
+          "cached_bytes": 39826,
+          "http_status": 200
+        },
+        {
+          "productfilename": "jw06543-o002_t002_niriss_clear-gr700xd-substrip256_x1dints.fits",
+          "datauri": "mast:JWST/product/jw06543-o002_t002_niriss_clear-gr700xd-substrip256_x1dints.fits",
+          "contentlength": "660291840",
+          "contentchecksum": "md5:938a0a409ffd394f717dd74fd40c4348",
+          "cache_file": "jw06543-o002_t002_niriss_clear-gr700xd-substrip256_x1dints.fits.gz",
+          "cache_sha256": "8e4c283efc05e742b07f17c2fd1c63ad831a7c8a741c597a366656db31f87f03",
+          "fits_or_ecsv_sha256": "01a1f4848f5b712ff1dbe7b3e323aa97d27c4041e72ba7f49432edd1b2e5f0b2",
+          "bytes": 660291840,
+          "cached_bytes": 115132700,
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "target": "LHS 1140 c",
+      "association": "jw07073-o031_t002_niriss_clear-gr700xd-substrip256",
+      "release": "2025-07-26",
+      "scheduled": true,
+      "public": "PUBLIC",
+      "epoch": 660,
+      "predicted_bjd": 2460882.7343,
+      "products": [
+        {
+          "productfilename": "jw07073-o031_t002_niriss_clear-gr700xd-substrip256_whtlt.ecsv",
+          "datauri": "mast:JWST/product/jw07073-o031_t002_niriss_clear-gr700xd-substrip256_whtlt.ecsv",
+          "contentlength": "42352",
+          "contentchecksum": "md5:a3c96bf075a4348ee9a23b48861b64d4",
+          "cache_file": "jw07073-o031_t002_niriss_clear-gr700xd-substrip256_whtlt.ecsv.gz",
+          "cache_sha256": "cff518dfe8d1893a7ebd0976495be93b70988da10822994c2c2de6848bca1409",
+          "fits_or_ecsv_sha256": "ccbe7e946044da202ba2dd47765acc9aadc907b4c4b3d877aecf774ad54f4680",
+          "bytes": 42352,
+          "cached_bytes": 19151,
+          "http_status": 200
+        },
+        {
+          "productfilename": "jw07073-o031_t002_niriss_clear-gr700xd-substrip256_x1dints.fits",
+          "datauri": "mast:JWST/product/jw07073-o031_t002_niriss_clear-gr700xd-substrip256_x1dints.fits",
+          "contentlength": "313237440",
+          "contentchecksum": "md5:68bb705635265467cd6f094a137e77da",
+          "cache_file": "jw07073-o031_t002_niriss_clear-gr700xd-substrip256_x1dints.fits.gz",
+          "cache_sha256": "ad5a7a19c0a5ec1179fc6a0cc4acbd25f28a27eeabc5b38e68272de4357c6a79",
+          "fits_or_ecsv_sha256": "bd11f25d7ded6073579e1280382e42524f2f9b36f1ca46aa39b7899cc329fef2",
+          "bytes": 313237440,
+          "cached_bytes": 54605950,
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "target": "LHS 1140 c",
+      "association": "jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048",
+      "release": "2025-11-13",
+      "scheduled": true,
+      "public": "PUBLIC",
+      "epoch": 689,
+      "predicted_bjd": 2460992.29456,
+      "products": [
+        {
+          "productfilename": "jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048_whtlt.ecsv",
+          "datauri": "mast:JWST/product/jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048_whtlt.ecsv",
+          "contentlength": "114120",
+          "contentchecksum": "md5:c907f6efdd634a879cdc390e1d3fe2ea",
+          "cache_file": "jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048_whtlt.ecsv.gz",
+          "cache_sha256": "8a3c82aafe11aee860da8496f2f261301fad3ebc1a38f6aa4df92c4eb767f690",
+          "fits_or_ecsv_sha256": "4db2021afa7b5b193b0f2e03a393d82f8a99c77d364e8039121b61b68c682568",
+          "bytes": 114120,
+          "cached_bytes": 49124,
+          "http_status": 200
+        },
+        {
+          "productfilename": "jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits",
+          "datauri": "mast:JWST/product/jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits",
+          "contentlength": "374598720",
+          "contentchecksum": "md5:a2461af552a8994dc38f2ebe825ca8b0",
+          "cache_file": "jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits.gz",
+          "cache_sha256": "379c411d54479f6b957e305e7d414b7daad20ec63c31055c60858b57ff1b30e1",
+          "fits_or_ecsv_sha256": "1bd6d1344a1ca944970ec24fb3c0861f12048cd026ff187985fabdec3c0b7e07",
+          "bytes": 374598720,
+          "cached_bytes": 122751243,
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "target": "LHS 1140 c",
+      "association": "jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048",
+      "release": "2026-08-04",
+      "scheduled": true,
+      "public": "PUBLIC",
+      "epoch": 759,
+      "predicted_bjd": 2461256.75036,
+      "products": [
+        {
+          "productfilename": "jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048_whtlt.ecsv",
+          "datauri": "mast:JWST/product/jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048_whtlt.ecsv",
+          "contentlength": "114167",
+          "contentchecksum": "md5:7e8d6fcb1d085d3f2a7f74d6dcf9cb37",
+          "cache_file": "jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048_whtlt.ecsv.gz",
+          "cache_sha256": "28fefbee91b32ee7e6fd16ab6812817e4554786fc84c66fb5206737a294666cf",
+          "fits_or_ecsv_sha256": "cb9ac5908f00e51488354dfcf27aa2dec2ee002e1ebb3c4bb36ab0eb2a0669ac",
+          "bytes": 114167,
+          "cached_bytes": 49030,
+          "http_status": 200
+        },
+        {
+          "productfilename": "jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits",
+          "datauri": "mast:JWST/product/jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits",
+          "contentlength": "374022720",
+          "contentchecksum": "md5:e7001881e1d18fd43c2e3a2c5bbe3c95",
+          "cache_file": "jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048_x1dints.fits.gz",
+          "cache_sha256": "84552de8fac0594353f1ebf8fc4bce243b7554fe058303b192db988a68068821",
+          "fits_or_ecsv_sha256": "a42ff339476981bf29082c0086b8a2cfe307b8b5b413bfc93dad39c90872000a",
+          "bytes": 374022720,
+          "cached_bytes": 122593557,
+          "http_status": 200
+        }
+      ]
+    }
+  ],
+  "mission_reproducibility": {
+    "seed": 70734711,
+    "training_draws": 2048,
+    "held_out_draws": 65536,
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.0",
+      "astropy": "8.0.3",
+      "matplotlib": "3.10.8",
+      "batman-package": "2.5.3",
+      "threadpoolctl": "3.8.0",
+      "requests": "2.33.1",
+      "pypdf": "6.9.2"
+    }
+  },
+  "source_sha256": {
+    "JWST_EXOPLANET_BIOSIGNATURE_REPORT.md": "b2278eaedb4eaab359746e9cc7f9345af4d5658b6bea97664d89468625fa5cf2",
+    "summary.json": "c14d37ab938417855d5d977b109f7facad58531c3e37124203e79fcb31772b9b",
+    "archive_shortlist.csv": "e1086a91dd5bd7ba208fb462b8aecbd2524741b8eea19bc9f495a8bf49b18c2c",
+    "transmission_spectra.csv": "8cfca0d31d6031cfddb76ba5cf39ec586771a11f2910cec5fae4bdcc95bb3d7f",
+    "white_light.csv": "f84700261d19f89b234296ea85e5e2f77930fba48c56dda575b60816c840b214",
+    "spectral_covariance.npz": "8f4c096e7ff6ed432d57d0783bb0178a38507462b76424e8d0470a6f5012dcd9",
+    "JWST_EXOPLANET_DIAGNOSTICS.png": "75280222a2da4cc539b3c5b094d887a47adf8fc617031ec499aa1d88f2f18d01"
+  },
+  "astrometry": {
+    "host": "LHS 1140",
+    "tic_id": "TIC 92226327",
+    "source_id": "2371032916186181760",
+    "catalogue": "Gaia DR4",
+    "frame": "ICRS",
+    "position_epoch": "J2000.0",
+    "ra_j2000_deg": 11.247212323608446,
+    "dec_j2000_deg": -15.27154024911143,
+    "gaia_catalogue_row": {
+      "ref_epoch": 2017.5,
+      "ra": 11.24881526469161,
+      "dec": -15.274439904341971,
+      "parallax": 66.88572710364329,
+      "pmra": 318.1094113258275,
+      "pmdec": -596.5095830452825,
+      "radial_velocity": -14.354529,
+      "phot_g_mean_mag": 12.67794
+    },
+    "nasa_composite_position_deg": {
+      "ra": 11.248632,
+      "dec": -15.2741085
+    },
+    "nasa_cross_id": "Gaia DR3 2371032916186181760",
+    "gaia_adql": "SELECT source_id, ref_epoch, ra, dec, parallax, pmra, pmdec, radial_velocity, phot_g_mean_mag, COORD1(EPOCH_PROP_POS(ra,dec,parallax,pmra,pmdec,radial_velocity,ref_epoch,2000.0)) AS ra_j2000, COORD2(EPOCH_PROP_POS(ra,dec,parallax,pmra,pmdec,radial_velocity,ref_epoch,2000.0)) AS dec_j2000 FROM gaiadr4.gaia_source WHERE source_id = 2371032916186181760",
+    "gaia_tap_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ref_epoch%2C+ra%2C+dec%2C+parallax%2C+pmra%2C+pmdec%2C+radial_velocity%2C+phot_g_mean_mag%2C+COORD1%28EPOCH_PROP_POS%28ra%2Cdec%2Cparallax%2Cpmra%2Cpmdec%2Cradial_velocity%2Cref_epoch%2C2000.0%29%29+AS+ra_j2000%2C+COORD2%28EPOCH_PROP_POS%28ra%2Cdec%2Cparallax%2Cpmra%2Cpmdec%2Cradial_velocity%2Cref_epoch%2C2000.0%29%29+AS+dec_j2000+FROM+gaiadr4.gaia_source+WHERE+source_id+%3D+2371032916186181760",
+    "nasa_tap_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2Cgaia_dr3_id%2Ctic_id%2Cra%2Cdec+FROM+pscomppars+WHERE+pl_name%3D%27LHS+1140+c%27&format=csv",
+    "method": "Matched the NASA archive host identifier to the DR4 source and position. ESA EPOCH_PROP_POS propagates the DR4 six-dimensional motion from its reference epoch to J2000.0. The independent STScI fixed-target J2000 coordinates agree within 0.02 arcsec."
+  },
+  "literature_scope": {
+    "checked_utc": "2026-12-10T16:56:43.276358+00:00",
+    "search": "(all:\"LHS 1140\" OR all:\"LHS-1140\") AND (all:\"JWST\" OR all:\"Webb\") AND submittedDate:[200001010000 TO 202612102359]",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22LHS+1140%22+OR+all%3A%22LHS-1140%22%29+AND+%28all%3A%22JWST%22+OR+all%3A%22Webb%22%29+AND+submittedDate%3A%5B200001010000+TO+202612102359%5D&sortBy=submittedDate&sortOrder=descending&max_results=150",
+    "returned_records": 20,
+    "search_fields": "arXiv all-fields query, with titles and abstracts inspected",
+    "scope": "Broadband transmission analysis combining both G395M and both SOSS transits of c",
+    "records": [
+      {
+        "id": "http://arxiv.org/abs/2612.02752v1",
+        "title": "A JWST-Gaia Search for Cold Giants in Hot Rocks and Rocky Worlds",
+        "published": "2026-12-01T20:48:06Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2609.34635v2",
+        "title": "Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST",
+        "published": "2026-09-28T08:51:14Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2608.19120v2",
+        "title": "No Persistent Helium Absorption in LHS 1140 b: Four JWST/NIRISS SOSS Transits and Multiepoch Stellar He I Variability",
+        "published": "2026-08-19T17:16:59Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2608.18290v2",
+        "title": "The Tidal Venus Phenomenon: Demographics and Case Studies",
+        "published": "2026-08-18T20:15:04Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2608.13473v1",
+        "title": "No Helium Detected in LHS 1140 b from Four JWST NIRISS/SOSS Transits",
+        "published": "2026-08-13T16:58:27Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2608.13470v2",
+        "title": "Strict Limits on Helium Absorption from LHS 1140 b from Four JWST NIRISS Transits",
+        "published": "2026-08-13T16:54:59Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2601.22115v2",
+        "title": "Densities of small planets around the M dwarfs TOI-4336 A and TOI-4342 with ESPRESSO: Three sub-Neptunes, one super-Earth, and a Neptune-mass candidate",
+        "published": "2026-01-29T18:44:17Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2601.02621v2",
+        "title": "Where does the simplified Stellar Contamination Model fail in Exoplanet Transmission Spectroscopy?",
+        "published": "2026-01-06T00:40:16Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2510.11397v1",
+        "title": "Reanalysis of the eclipses of LHS 1140 c: No evidence of an atmosphere and implications for the internal structure of the planet",
+        "published": "2025-10-13T13:41:16Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2507.02052v2",
+        "title": "Uniform Reanalysis of JWST MIRI 15μm Exoplanet Eclipse Observations using Frame-Normalized Principal Component Analysis",
+        "published": "2025-07-02T18:00:06Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2412.05188v3",
+        "title": "Novel Physics of Escaping Secondary Atmospheres May Shape the Cosmic Shoreline",
+        "published": "2024-12-06T17:09:33Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2407.09009v2",
+        "title": "Probing Cold-to-Temperate Exoplanetary Atmospheres: The Role of Water Condensation on Surface Identification with JWST",
+        "published": "2024-07-12T05:58:28Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2406.15136v1",
+        "title": "Transmission Spectroscopy of the Habitable Zone Exoplanet LHS 1140 b with JWST/NIRISS",
+        "published": "2024-06-21T13:34:19Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2403.13265v2",
+        "title": "LHS 1140 b is a potentially habitable water world",
+        "published": "2024-03-20T03:02:16Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2208.06333v1",
+        "title": "TOI-1452 b: SPIRou and TESS reveal a super-Earth in a temperate orbit transiting an M4 dwarf",
+        "published": "2022-08-12T15:42:07Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2012.11426v1",
+        "title": "Detectability of biosignatures on LHS 1140 b",
+        "published": "2020-12-21T15:30:16Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2011.08815v1",
+        "title": "Hubble WFC3 Spectroscopy of the Habitable-zone Super-Earth LHS 1140 b",
+        "published": "2020-11-17T18:25:01Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2006.09941v1",
+        "title": "On the Diversity of M-Star Astrospheres and the Role of Galactic Cosmic Rays Within",
+        "published": "2020-06-17T15:39:34Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/1905.02560v1",
+        "title": "Detectability of atmospheric features of Earth-like planets in the habitable zone around M dwarfs",
+        "published": "2019-05-07T13:39:13Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/1808.00485v2",
+        "title": "A second terrestrial planet orbiting the nearby M dwarf LHS 1140",
+        "published": "2018-08-01T18:03:01Z"
+      }
+    ],
+    "selected_references": [
+      [
+        "GO 7073, Charting the Cosmic Shoreline",
+        "https://www.stsci.edu/jwst-program-info/download/jwst/pdf/7073/"
+      ],
+      [
+        "Previously published serendipitous LHS 1140 c spectrum",
+        "https://arxiv.org/abs/2406.15136"
+      ],
+      [
+        "GO 7073 SOSS visit already used in a helium study",
+        "https://iopscience.iop.org/article/10.3847/2041-8213/aebf65"
+      ],
+      [
+        "LHS 1140 planet masses and ephemerides",
+        "https://iopscience.iop.org/article/10.3847/2041-8213/ad1691"
+      ]
+    ]
+  }
+}

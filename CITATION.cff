@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: dataset
+title: "Two-transit limits on the 3.3 and 4.3 µm bands of LHS 1140 c"
+message: "Please cite this version when using the measurements, control trials or verification code."
+authors:
+  - family-names: "Jimenez Alba"
+    given-names: "David"
+    affiliation: "Independent Researcher, Spain"
+version: "1.0.0"
+doi: "10.5281/zenodo.25066706"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/Belzedar94/lhs-1140-c-jwst"
+abstract: "A calibrated two-band null from two JWST G395M transits, with two SOSS epochs as a separate test of spectral repeatability."
+keywords:
+  - JWST
+  - transmission spectroscopy
+  - "LHS 1140 c"

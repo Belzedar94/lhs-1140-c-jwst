@@ -1,0 +1,5 @@
+planet,association,release,program,mode,radius_earth,eqt_K,strict_cut,scheduled_letter_match,linear_ephemeris_overlap
+LHS 1140 c,jw07073-o032_t002_nirspec_f290lp-g395m-s1600a1-sub2048,2026-08-04,7073,F290LP;G395M,1.272,422.0,True,True,True
+LHS 1140 c,jw07073-o033_t002_nirspec_f290lp-g395m-s1600a1-sub2048,2025-11-13,7073,F290LP;G395M,1.272,422.0,True,True,True
+LHS 1140 c,jw07073-o031_t002_niriss_clear-gr700xd-substrip256,2025-07-26,7073,CLEAR;GR700XD,1.272,422.0,True,True,True
+LHS 1140 c,jw06543-o002_t002_niriss_clear-gr700xd-substrip256,2024-04-08,6543,CLEAR;GR700XD,1.272,422.0,True,False,True
